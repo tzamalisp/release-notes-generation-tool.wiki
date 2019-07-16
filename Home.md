@@ -1,1 +1,4 @@
-Welcome to the release-notes-generation-tool wiki!
+## Welcome to the Release Notes Generation Tool wiki!
+
+To get some help of the arguments that compose the tool please apply the following line of code to your terminal:
+* python rlgen.py -h
