@@ -1,1 +1,1 @@
-It is based inside the _conf_ folded
+It is based inside the _conf_ folder
