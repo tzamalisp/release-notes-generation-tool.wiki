@@ -1,6 +1,6 @@
 It is based inside the _conf_ folder
 
-#### Below you can see the fields you can adjust to access JIRA or Bugzilla APIs
+**Below you can see the fields you can adjust to access JIRA or Bugzilla APIs, including some examples:**
 
 [author]
 * firstname = Pantelis
