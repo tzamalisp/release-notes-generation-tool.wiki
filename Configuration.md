@@ -33,4 +33,4 @@ It is based inside the _conf_ folder
 * api_key = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
 [path]
-* directory =
+* directory = Desktop/release-notes
