@@ -1,1 +1,1 @@
-it is based inside _conf_ folded
+It is based inside the _conf_ folded
