@@ -9,14 +9,17 @@ Arguments:
 * -i _issue ID_
 * -f _function_:
    * _r: releases_
-   *_i: bug information_
+   * _i: bug information_
    * _c: bug comments_
    * _h: bug history_
    * _a: user assigned bugs_
    * _u: user information_
-* -u _username for information or bugs assigned to it_
+* -u _username for retrieving information or bugs assigned to it_
 
 ### Examples
+release notes:
+- python rlgen.py -t b -r 3.4 3.6 -f r
+
 bug information:
 - python rlgen.py -t b -i 1144467 -f i
 
@@ -27,9 +30,9 @@ bug history:
 - python rlgen.py -t b -i 1144467 -f h
 
 user info:
-- python rlgen.py -t b -u lhenry@mozilla.com -o i
+- python rlgen.py -t b -u johndoe@example.com -f i
 
 user bugs:
-- python rlgen.py -t b -u lhenry@mozilla.com -o b
+- python rlgen.py -t b -u johndoe@example.com -f a
 
 
