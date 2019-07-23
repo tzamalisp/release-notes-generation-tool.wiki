@@ -15,22 +15,29 @@ Arguments:
    * _a: user assigned bugs_
    * _u: user information_
 * -u _username for retrieving information or bugs assigned to it_
+* -n _add fields to your query (e.g. -n 'resolution' -n 'qa_contact')_
 
 ### Examples
 release notes:
-- python rlgen.py -t b -r 3.4 3.6 -f r
+* python rlgen.py -t b -r 3.4 3.6 -f r
+
+release notes, adding fields to export:
+* python rlgen.py -t b -f r -r 3.4 -n 'resolution' -n 'qa_contact'
 
 bug information:
-- python rlgen.py -t b -i 1144467 -f i
+* python rlgen.py -t b -i 1144467 -f i
+
+bug information, adding fields to export:
+* python rlgen.py -t b -f i -i 1376835 -n 'resolution' -n 'qa_contact'
 
 bug comments:
-- python rlgen.py -t b -i 1144467 -f c
+* python rlgen.py -t b -i 1144467 -f c
 
 bug history:
-- python rlgen.py -t b -i 1144467 -f h
+* python rlgen.py -t b -i 1144467 -f h
 
 user info:
-- python rlgen.py -t b -u johndoe@example.com -f i
+* python rlgen.py -t b -u johndoe@example.com -f i
 
 user bugs:
 - python rlgen.py -t b -u johndoe@example.com -f a
