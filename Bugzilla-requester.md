@@ -8,11 +8,13 @@ Arguments:
 * -t _tracker: b_
 * -i _issue ID_
 * -f _function_:
-   * i: bug information 
-   * c: bug comments
-   * h: bug history
-* -u _username of search for information or bugs assigned to it_
-* -o _operation: b: user bugs, i: user information_
+   _* r: releases_
+   _* i: bug information_
+   _* c: bug comments_
+   _* h: bug history_
+   _* a: user assigned bugs_
+   _* u: user information_
+* -u _username for information or bugs assigned to it_
 
 ### Examples
 bug information:
