@@ -9,7 +9,7 @@ Arguments:
 * -i _issue ID_
 * -f _function_:
    * _r: releases_
-   * _i: bug information_
+   * _b: bug information_
    * _c: bug comments_
    * _h: bug history_
    * _a: user assigned bugs_
