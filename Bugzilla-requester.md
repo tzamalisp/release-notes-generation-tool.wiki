@@ -19,6 +19,9 @@ Arguments:
 
 ### Examples
 release notes:
+* python rlgen.py -t b -r 3.4 -f r
+
+release notes, adding releases:
 * python rlgen.py -t b -r 3.4 3.6 -f r
 
 release notes, adding fields to export:
