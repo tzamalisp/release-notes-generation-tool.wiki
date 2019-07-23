@@ -25,19 +25,19 @@ release notes, adding fields to export:
 * python rlgen.py -t b -f r -r 3.4 -n 'resolution' -n 'qa_contact'
 
 bug information:
-* python rlgen.py -t b -i 1144467 -f i
+* python rlgen.py -t b -i 1376835 -f b
 
 bug information, adding fields to export:
-* python rlgen.py -t b -f i -i 1376835 -n 'resolution' -n 'qa_contact'
+* python rlgen.py -t b -f i -b 1376835 -n 'resolution' -n 'qa_contact'
 
 bug comments:
-* python rlgen.py -t b -i 1144467 -f c
+* python rlgen.py -t b -i 1376835 -f c
 
 bug history:
-* python rlgen.py -t b -i 1144467 -f h
+* python rlgen.py -t b -i 1376835 -f h
 
 user info:
-* python rlgen.py -t b -u johndoe@example.com -f i
+* python rlgen.py -t b -u johndoe@example.com -f u
 
 user bugs:
 - python rlgen.py -t b -u johndoe@example.com -f a
