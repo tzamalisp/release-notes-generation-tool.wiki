@@ -31,7 +31,7 @@ bug information:
 * python rlgen.py -t b -i 1376835 -f b
 
 bug information, adding fields to export:
-* python rlgen.py -t b -f i -b 1376835 -n 'resolution' -n 'qa_contact'
+* python rlgen.py -t b -f b -i 1376835 -n 'resolution' -n 'qa_contact'
 
 bug comments:
 * python rlgen.py -t b -i 1376835 -f c
