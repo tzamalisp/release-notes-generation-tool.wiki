@@ -10,7 +10,9 @@ Arguments:
 - -f _function_:
 
 ** i: bug information 
+
 ** c: bug comments
+
 ** h: bug history
 
 - -u _username of search for information or bugs assigned to it_
