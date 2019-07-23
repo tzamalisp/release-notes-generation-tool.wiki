@@ -8,9 +8,9 @@ Arguments:
 - -t _tracker: b_
 - -i _issue ID_
 - -f _function_: 
--- i: bug information 
--- c: bug comments
--- h: bug history
+** i: bug information 
+** c: bug comments
+** h: bug history
 - -u _username of search for information or bugs assigned to it_
 - -o _operation: b: user bugs, i: user information_
 
