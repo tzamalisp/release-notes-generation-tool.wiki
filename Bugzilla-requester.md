@@ -46,3 +46,9 @@ user bugs:
 - python rlgen.py -t b -u johndoe@example.com -f a
 
 
+## Fields
+
+| Column 1       | Column 2     | Column 3     |
+| :------------- | :----------: | -----------: |
+|  Cell Contents | More Stuff   | And Again    |
+| You Can Also   | Put Pipes In | Like this \| |
