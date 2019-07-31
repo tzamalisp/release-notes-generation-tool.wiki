@@ -1,14 +1,12 @@
 Arguments:
-- -t _tracker: j_
-- -i _issue ID_
-- -n _custom field Name_
-- -c _custom field ID_
+* --tracker _or_ -t --> _tracker: b_
+* --issue _or_ -i _issue ID_
+* --function _or_ -f _function_:
+   * _r: releases_
+   * _b: bug information_
 
 ### Examples
 
-bug information with Custom field declaration:
-- python rlgen.py -t j -i JBCS-535 -n 'Target Release' -c 12311240
-
-bug information without Custom field declaration:
-- python rlgen.py -t j -i JBCS-535
+Bug Information:
+* python rlgen.py --tracker j -issue JBCS-535 --function b
 
