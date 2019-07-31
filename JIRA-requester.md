@@ -1,11 +1,9 @@
 Arguments:
-* --tracker _or_ -t <_tracker: b_>
-* --issue _or_ -i
-   * _issue ID_
-* --function _or_ -f
-   * _function_:
-      * _r: releases_
-      * _b: bug information_
+* --tracker _or_ -t **<_tracker: b_>**
+* --issue _or_ -i **<_issue ID_>**
+* --function _or_ -f **_function_**
+   * _r: releases_
+   * _b: bug information_
 
 ### Examples
 
