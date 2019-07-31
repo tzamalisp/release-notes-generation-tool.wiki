@@ -8,5 +8,5 @@ Arguments:
 ### Examples
 
 Bug Information:
-* python rlgen.py --tracker j -issue JBCS-535 --function b
+* python rlgen.py --tracker j --issue JBCS-535 --function b
 
