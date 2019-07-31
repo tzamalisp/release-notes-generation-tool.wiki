@@ -4,6 +4,7 @@ Arguments:
 * --function _or_ -f **<_function_>**
    * _r: releases_
    * _b: bug information_
+* --output _or_ -o **<_custom output path_>**
 
 ### Examples
 
