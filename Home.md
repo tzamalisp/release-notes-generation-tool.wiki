@@ -1,8 +1,8 @@
 ## Welcome to the Release Notes Generation Tool (RLGEN) wiki!
 
 ### Requirements
-- Python 3.x
-- jira module (pip install jira)
+* Python 3.x
+* requests (pip install requests)
 
 To get some help of the arguments that compose the tool please apply the following line of code to your terminal:
 * python rlgen.py -h
