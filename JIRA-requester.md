@@ -16,6 +16,10 @@ Arguments:
 
 ### Examples
 
+Release Notes:
+* python rlgen.py --tracker j --release '5.backlog.GA' --function r
+* python rlgen.py --tracker j --release '5.backlog.GA' 'httpd 2.4.backlog.GA' --function r
+
 Bug Information:
 * python rlgen.py --tracker j --issue JBCS-535 --function b
 
