@@ -23,3 +23,6 @@ Release Notes:
 Bug Information:
 * python rlgen.py --tracker j --issue JBCS-535 --function b
 
+Bug Comments:
+python rlgen.py --tracker j --issue JBCS-535 --function c
+
