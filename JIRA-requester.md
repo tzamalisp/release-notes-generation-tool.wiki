@@ -1,10 +1,18 @@
 Arguments:
 * --tracker _or_ -t **<_tracker: j_>**
+* --release
+   * add each Target Release Name separated with SPACE character, inside quotes
 * --issue _or_ -i **<_issue ID_>**
 * --function _or_ -f **<_function_>**
    * _r: releases_
    * _b: bug information_
+   * _c: bug comments_
 * --output _or_ -o **<_custom output path_>**
+* --zonetime _or_ -z **<0: Disable, 1: Enable - by default is Disabled>**
+* --debug _or- -d **<0: DEBUG, 1: INFO, 2: WARNING>**
+   * define the level of debugging (0: DEBUG, 1: INFO, 2: WARNING)
+* --ascending _or_ -a **<a: ascending, d: descending>**
+   * add the operation you want for ascending/descending order of the release note results retrieved from JIRA API (a: ascending, d: descending)
 
 ### Examples
 
