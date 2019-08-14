@@ -62,25 +62,41 @@ user bugs:
 | CC | cc | Users who may not have a direct role to play on this bug, but who are interested in its progress. |
 | Changed | last_change_time | When this bug was last updated. |
 | Classification | classification | Bugs are categorized into Classifications, Products, and Components. classifications are the top-level categorization. |
-| Clone Of | | The bug listed here was the bug cloned to create this bug |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Clone Of | cf_clone_of | The bug listed here was the bug cloned to create this bug |
+| Component | | Components are second-level categories; each belongs to a particular Product. Select a Product to narrow down this list. |
+| Content | | This is a field available in searches that does a Google-like 'full-text' search on the Summary and Comment fields. |
+| Creation date | | When the bug was filed. |
+| Depends On | depends_on | The bugs listed here must be resolved before this bug can be resolved. |
+| Environment | cf_environment | This field is used for unformatted text that helps to further describe the bug report. |
+| Fixed In Version | cf_fixed_in | The full package version. PGM uses to check if brew build is in errata tool. |
+| | cf_doc_type | |
+| | cf_last_closed | |
+| | cf_release_notes | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | deadline | |
+| | docs_contact | |
+| | dupe_of | |
+| | is_cc_accessible | |
+| | is_confirmed | |
+| | is_creator_accessible | |
+| | is_open | |
+| | keywords | |
+| | op_sys | |
+| | platform | |
+| | priority | |
+| | product | |
+| | qa_contact | |
+| | qa_contact_detail | |
+| | resolution | |
+| | see_also | |
+| | severity | |
+| | status | |
+| | summary | |
+| | target_milestone | |
+| | target_release | |
+| | url | |
+| | version | |
+| | whiteboard | |
