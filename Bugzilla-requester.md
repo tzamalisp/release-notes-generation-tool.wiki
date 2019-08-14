@@ -15,7 +15,7 @@ Arguments:
    * _a: user assigned bugs_
    * _u: user information_
 * -u _username for retrieving information or bugs assigned to it_
-* -n _add fields to your query (e.g. -n 'resolution' -n 'qa_contact')_
+* -n _add search fields to your query (e.g. -n 'resolution' -n 'qa_contact')_
 
 ### Examples
 release notes:
