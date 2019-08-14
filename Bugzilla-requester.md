@@ -58,5 +58,7 @@ user bugs:
 |----------|:-------------:|----------|
 | Assignee | assigned_to | The person in charge of resolving the bug. |
 | Blocks | blocks | This bug must be resolved before the bugs listed in this field can be resolved. |
-| Bug ID | right-aligned | The numeric id of a bug, unique within this entire installation of Bugzilla. |
+| Bug ID | id | The numeric id of a bug, unique within this entire installation of Bugzilla. |
 | CC | cc | Users who may not have a direct role to play on this bug, but who are interested in its progress. |
+| Changed | last_change_time | When this bug was last updated. |
+| Classification | classification | Bugs are categorized into Classifications, Products, and Components. classifications are the top-level categorization. |
