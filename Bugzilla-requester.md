@@ -103,5 +103,5 @@ user bugs:
 | Whiteboard | whiteboard | Each bug has a free-form single-line text entry box for adding tags and status information. |
 
 Related source links:
-* [https://bugzilla.redhat.com/page.cgi?id=fields.html#target_release]
-* [https://www.nlnetlabs.nl/bugs-script/page.cgi?id=quicksearch.html]
+* [https://bugzilla.redhat.com/page.cgi?id=fields.html#target_release](https://bugzilla.redhat.com/page.cgi?id=fields.html#target_release)
+* [https://www.nlnetlabs.nl/bugs-script/page.cgi?id=quicksearch.html](https://www.nlnetlabs.nl/bugs-script/page.cgi?id=quicksearch.html)
