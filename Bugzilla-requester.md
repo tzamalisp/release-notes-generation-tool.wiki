@@ -57,33 +57,33 @@ user bugs:
 |  Field   | Field Name(s) to search | Description |
 |----------|:-------------:|----------|
 | Assignee | assigned_to | The person in charge of resolving the bug. |
+| Assignee Detailed Information | assigned_to_detail | Information about the person in charge of resolving the bug. |
 | Blocks | blocks | This bug must be resolved before the bugs listed in this field can be resolved. |
-| Bug ID | id | The numeric id of a bug, unique within this entire installation of Bugzilla. |
 | CC | cc | Users who may not have a direct role to play on this bug, but who are interested in its progress. |
-| Changed | last_change_time | When this bug was last updated. |
-| Classification | classification | Bugs are categorized into Classifications, Products, and Components. classifications are the top-level categorization. |
+| | cc_detail | |
 | Clone Of | cf_clone_of | The bug listed here was the bug cloned to create this bug |
-| Component | | Components are second-level categories; each belongs to a particular Product. Select a Product to narrow down this list. |
-| Content | | This is a field available in searches that does a Google-like 'full-text' search on the Summary and Comment fields. |
-| Creation date | | When the bug was filed. |
-| Depends On | depends_on | The bugs listed here must be resolved before this bug can be resolved. |
+| | cf_doc_type | |
 | Environment | cf_environment | This field is used for unformatted text that helps to further describe the bug report. |
 | Fixed In Version | cf_fixed_in | The full package version. PGM uses to check if brew build is in errata tool. |
-| | cf_doc_type | |
 | | cf_last_closed | |
 | | cf_release_notes | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Classification | classification | Bugs are categorized into Classifications, Products, and Components. classifications are the top-level categorization. |
+| Component | | Components are second-level categories; each belongs to a particular Product. Select a Product to narrow down this list. |
+| Creation date | creation_time | When the bug was filed. |
+| | creator | |
+| | creator_detail | |
 | | deadline | |
+| Depends On | depends_on | The bugs listed here must be resolved before this bug can be resolved. |
 | | docs_contact | |
 | | dupe_of | |
+| | groups | |
+| Bug ID | id | The numeric id of a bug, unique within this entire installation of Bugzilla. |
 | | is_cc_accessible | |
 | | is_confirmed | |
 | | is_creator_accessible | |
 | | is_open | |
 | | keywords | |
+| Changed | last_change_time | When this bug was last updated. |
 | | op_sys | |
 | | platform | |
 | | priority | |
