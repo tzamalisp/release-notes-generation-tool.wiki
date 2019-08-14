@@ -87,13 +87,13 @@ user bugs:
 | | op_sys | |
 | | platform | |
 | | priority | |
-| | product | |
-| | qa_contact | |
-| | qa_contact_detail | |
-| | resolution | |
-| | see_also | |
-| | severity | |
-| | status | |
+| Product | product | Bugs are categorised into Products and Components. Select a Classification to narrow down this list. |
+| QA Contact | qa_contact | The person responsible for confirming this bug if it is unconfirmed, and for verifying the fix once the bug has been resolved. |
+| QA Contact information| qa_contact_detail | QA person's detailed information |
+| Resolution | resolution | The Resolution field indicates what happened to this bug. |
+| See Also | see_also | |
+| Severity | severity | Bug report's importance and can have the following values: urgent, high, medium, low, unspecified |
+| Status | status | The Status field indicates the current state of a bug. e.g. NEW, ASSIGNED, ON_DEV, POST, MODIFIED, ON_QA, VERIFIED, RELEASE_PENDING, CLOSED |
 | Summary | summary | The bug summary is a short sentence which succinctly describes what the bug is about. |
 | Target Milestone | target_milestone | The Target Milestone field is used to define when the engineer the bug is assigned to expects to fix it. |
 | Target Release | target_release | The Target Release field is used to define when the bug is expected to be fixed.  |
@@ -101,3 +101,7 @@ user bugs:
 | Version | version | The version field defines the version of the software the bug was found in. |
 | Votes | votes | Some bugs can be voted for, and you can limit your search to bugs with more than a certain number of votes. |
 | Whiteboard | whiteboard | Each bug has a free-form single-line text entry box for adding tags and status information. |
+
+Related source links:
+* [https://bugzilla.redhat.com/page.cgi?id=fields.html#target_release]
+* [https://www.nlnetlabs.nl/bugs-script/page.cgi?id=quicksearch.html]
