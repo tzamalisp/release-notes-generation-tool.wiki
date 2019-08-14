@@ -94,9 +94,9 @@ user bugs:
 | | see_also | |
 | | severity | |
 | | status | |
-| | summary | |
-| | target_milestone | |
-| | target_release | |
+| Summary | summary | The bug summary is a short sentence which succinctly describes what the bug is about. |
+| Target Milestone | target_milestone | The Target Milestone field is used to define when the engineer the bug is assigned to expects to fix it. |
+| Target Release | target_release | The Target Release field is used to define when the bug is expected to be fixed.  |
 | URL | url | Bugs can have a URL associated with them - for example, a pointer to a web site where the problem is seen. |
 | Version | version | The version field defines the version of the software the bug was found in. |
 | Votes | votes | Some bugs can be voted for, and you can limit your search to bugs with more than a certain number of votes. |
