@@ -54,8 +54,8 @@ user bugs:
 
 ## Fields
 
-| Tables   |      Are      |
+|  Field   | Field Name(s) |
 |----------|:-------------:|
-| col 1 is |  left-aligned |
+| Assignee |   assignee |
 | col 2 is |    centered   |
 | col 3 is | right-aligned |
