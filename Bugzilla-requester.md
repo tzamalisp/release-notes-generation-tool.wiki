@@ -54,8 +54,9 @@ user bugs:
 
 ## Fields
 
-|  Field   | Field Name(s) |
-|----------|:-------------:|
-| Assignee |   assignee |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
+|  Field   | Field Name(s) to search | Description |
+|----------|:-------------:|----------|
+| Assignee | assigned_to | The person in charge of resolving the bug. |
+| Blocks | blocks | This bug must be resolved before the bugs listed in this field can be resolved. |
+| Bug ID | right-aligned | The numeric id of a bug, unique within this entire installation of Bugzilla. |
+| CC | cc | Users who may not have a direct role to play on this bug, but who are interested in its progress. |
