@@ -60,34 +60,34 @@ user bugs:
 | Assignee Detailed Information | assigned_to_detail | Information about the person in charge of resolving the bug. |
 | Blocks | blocks | This bug must be resolved before the bugs listed in this field can be resolved. |
 | CC | cc | Users who may not have a direct role to play on this bug, but who are interested in its progress. |
-| | cc_detail | |
+| CC Information| cc_detail | Detailed information about users who may not have a direct role to play on this bug. |
 | Clone Of | cf_clone_of | The bug listed here was the bug cloned to create this bug |
-| | cf_doc_type | |
+| Doc Type | cf_doc_type | This field is a pull-down used to indicate the type of documentation to appear in the next field "Doc Text". Depending on the value chosen, the template in the "Doc Text" field will change accordingly.  |
 | Environment | cf_environment | This field is used for unformatted text that helps to further describe the bug report. |
 | Fixed In Version | cf_fixed_in | The full package version. PGM uses to check if brew build is in errata tool. |
-| | cf_last_closed | |
-| | cf_release_notes | |
+| Last Closed | cf_last_closed | When this bug was last marked as closed. Used for statistical purposes. |
+| Release Notes | cf_release_notes | Notes about the release where the bug is shown. |
 | Classification | classification | Bugs are categorized into Classifications, Products, and Components. classifications are the top-level categorization. |
 | Component | | Components are second-level categories; each belongs to a particular Product. Select a Product to narrow down this list. |
 | Creation date | creation_time | When the bug was filed. |
-| | creator | |
-| | creator_detail | |
-| | deadline | |
+| Creator | creator | The creator of the issue report |
+| Creator information | creator_detail | Detailed information about the creator of the issue report|
+| Deadline | deadline | When the issue to be resolved |
 | Depends On | depends_on | The bugs listed here must be resolved before this bug can be resolved. |
-| | docs_contact | |
-| | dupe_of | |
-| | groups | |
+| Docs Contact | docs_contact | The person responsible for documenting once the bug has been resolved. |
+| Dupe of | dupe_of | |
+| Groups | groups | |
 | Bug ID | id | The numeric id of a bug, unique within this entire installation of Bugzilla. |
-| | is_cc_accessible | |
-| | is_confirmed | |
-| | is_creator_accessible | |
-| | is_open | |
-| | keywords | |
+| CC Accessible | is_cc_accessible | The issue is accessible by users of the report who may not have a direct role to play on this bug. |
+| Confirmed | is_confirmed | The bug is unconfirmed (True/False) |
+| Creator Accessible| is_creator_accessible | The issue is accessible by the creator of the report (True/false)|
+| Open | is_open | If the issue is open (True/False) |
+| Keywords | keywords | Keywords from a defined list to bugs, in order to easily identify and group them. |
 | Changed | last_change_time | When this bug was last updated. |
-| | op_sys | |
-| | platform | |
-| | priority | |
-| Product | product | Bugs are categorised into Products and Components. Select a Classification to narrow down this list. |
+| Operating System | op_sys | The Operating System |
+| Hardware | platform | The hardware where the bug is shown |
+| Priority | priority | Bug report's importance is indicated here: urgent, high, medium, low, unspecified |
+| Product | product | Bugs are categorized into Products and Components. Select a Classification to narrow down this list. |
 | QA Contact | qa_contact | The person responsible for confirming this bug if it is unconfirmed, and for verifying the fix once the bug has been resolved. |
 | QA Contact information| qa_contact_detail | QA person's detailed information |
 | Resolution | resolution | The Resolution field indicates what happened to this bug. |
@@ -96,7 +96,7 @@ user bugs:
 | Status | status | The Status field indicates the current state of a bug. e.g. NEW, ASSIGNED, ON_DEV, POST, MODIFIED, ON_QA, VERIFIED, RELEASE_PENDING, CLOSED |
 | Summary | summary | The bug summary is a short sentence which succinctly describes what the bug is about. |
 | Target Milestone | target_milestone | The Target Milestone field is used to define when the engineer the bug is assigned to expects to fix it. |
-| Target Release | target_release | The Target Release field is used to define when the bug is expected to be fixed.  |
+| Target Release | target_release | The Target Release field is used to define when the bug is expected to be fixed. |
 | URL | url | Bugs can have a URL associated with them - for example, a pointer to a web site where the problem is seen. |
 | Version | version | The version field defines the version of the software the bug was found in. |
 | Votes | votes | Some bugs can be voted for, and you can limit your search to bugs with more than a certain number of votes. |
