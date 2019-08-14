@@ -97,6 +97,7 @@ user bugs:
 | | summary | |
 | | target_milestone | |
 | | target_release | |
-| | url | |
-| | version | |
-| | whiteboard | |
+| URL | url | Bugs can have a URL associated with them - for example, a pointer to a web site where the problem is seen. |
+| Version | version | The version field defines the version of the software the bug was found in. |
+| Votes | votes | Some bugs can be voted for, and you can limit your search to bugs with more than a certain number of votes. |
+| Whiteboard | whiteboard | Each bug has a free-form single-line text entry box for adding tags and status information. |
