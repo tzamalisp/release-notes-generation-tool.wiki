@@ -16,7 +16,7 @@ Arguments:
    * _u: user information_
 * -u _username for retrieving information or bugs assigned to it_
 * -n _add search fields to your query (e.g. -n 'resolution' -n 'qa_contact')_
-* --output _or_ -o **<custom output path>**
+* --output _or_ -o **<_custom output path_>**
 
 ### Examples
 release notes:
