@@ -31,7 +31,7 @@ release notes, adding more than one releases to the query:
 * python rlgen.py --tracker b --release 3.4 3.6 --function r
 
 release notes, adding fields to export:
-* python rlgen.py --tracker b --release 3.4 --function r --name 'resolution' -name 'qa_contact'
+* python rlgen.py --tracker b --release 3.4 --function r --name 'resolution' --name 'qa_contact'
 
 bug information:
 * python rlgen.py --tracker b --issue 1376835 --function b
