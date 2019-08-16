@@ -24,31 +24,31 @@ Arguments:
 * --output _or_ -o **<_custom output path_>**
 
 ### Examples
-release notes:
+**release notes:**
 * python rlgen.py --tracker b --release 3.4 --function r
 
-release notes, adding more than one releases to the query:
+**release notes, adding more than one releases to the query:**
 * python rlgen.py --tracker b --release 3.4 3.6 --function r
 
-release notes, adding fields to export:
+**release notes, adding fields to export:**
 * python rlgen.py --tracker b --release 3.4 --function r --name 'resolution' --name 'qa_contact'
 
-bug information:
+**bug information:**
 * python rlgen.py --tracker b --issue 1376835 --function b
 
-bug information, adding fields to export:
+**bug information, adding fields to export:**
 * python rlgen.py --tracker b --issue 1376835 --function b --name 'resolution' --name 'qa_contact'
 
-bug comments:
+**bug comments:**
 * python rlgen.py --tracker b --issue 1376835 --function c
 
-bug history:
+**bug history:**
 * python rlgen.py --tracker b --issue 1376835 --function h
 
-user info:
+**user info:**
 * python rlgen.py --tracker b --user johndoe@example.com --function u
 
-user bugs:
+**user bugs:**
 - python rlgen.py --tracker b --user johndoe@example.com --function a
 
 
