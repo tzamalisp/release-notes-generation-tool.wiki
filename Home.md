@@ -10,4 +10,4 @@ To get some help of the arguments that compose the tool please apply the followi
 
 **Note 1:** Check the Configuration page to see how you can adjust the configuration file so you can access the APIs.
 
-**Note 2:** The log files are stored under the _log_ folder inside the RLGEN _program directory_.
+**Note 2:** The log files are stored under the _log_ folder inside the RLGen _program directory_.
