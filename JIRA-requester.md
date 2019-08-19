@@ -16,13 +16,19 @@ Arguments:
 
 ### Examples
 
-Release Notes:
+**Release Notes:**
 * python rlgen.py --tracker j --release '5.backlog.GA' --function r
 * python rlgen.py --tracker j --release '5.backlog.GA' 'httpd 2.4.backlog.GA' --function r
 
-Bug Information:
+**Bug Information:**
 * python rlgen.py --tracker j --issue JBCS-535 --function b
 
-Bug Comments:
+**Bug Information by adding custom field search term by user input from terminal:**
+* python rlgen.py --tracker j --issue JBCS-535 --function b --name 'TestFieldUserInput' 'TestFieldUserInput2' --customid 12311940 12310840
+
+**Bug Information by adding a simple search term from user input:**
+* python rlgen.py --tracker j --issue JBCS-535 --function b --searchterms 'worklog' 'progress'
+
+**Bug Comments:**
 * python rlgen.py --tracker j --issue JBCS-535 --function c
 
