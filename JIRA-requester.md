@@ -35,3 +35,4 @@ Arguments:
 **Bug Comments:**
 * python rlgen.py --tracker j --issue JBCS-535 --function c
 
+Note: If a field that is defined by the user (in command prompt or in the configuration file) is not a part of fields that are included in bug or release note reports (in the corresponding API) then it will not be exported in the AsciiDoc file.
