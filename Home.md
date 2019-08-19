@@ -1,4 +1,4 @@
-## Welcome to the Release Notes Generation Tool (RLGEN) wiki!
+## Welcome to the Release Notes Generation Tool (RLGen) wiki!
 
 ### Requirements
 * Python 3.x
