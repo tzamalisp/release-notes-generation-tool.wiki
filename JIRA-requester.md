@@ -7,6 +7,9 @@ Arguments:
    * _r: releases_
    * _b: bug information_
    * _c: bug comments_
+* --name _or_ -n:
+* --customid _or_ -c:
+* --searchterms _or_ -s:
 * --zonetime _or_ -z **<0: Disable, 1: Enable - by default is Disabled>**
 * --debug _or_ -d **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**
    * define the level of debugging (0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL)
