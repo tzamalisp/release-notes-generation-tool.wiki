@@ -24,7 +24,7 @@ Arguments:
 * python rlgen.py --tracker j --issue JBCS-535 --function b
 
 **Bug Information by adding custom field search term by user input from terminal:**
-* python rlgen.py --tracker j --issue JBCS-535 --function b --name 'TestFieldUserInput' 'TestFieldUserInput2' --customid 12311940 12310840
+* python rlgen.py --tracker j --issue JBCS-535 --function b --name 'TestFieldUserInput' --name 'TestFieldUserInput2' --customid 12311940 12310840
 
 **Bug Information by adding a simple search term from user input:**
 * python rlgen.py --tracker j --issue JBCS-535 --function b --searchterms 'worklog' 'progress'
