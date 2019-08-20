@@ -11,7 +11,7 @@ Arguments:
 * --customid _or_ -c:
 * --searchterms _or_ -s:
 * --zonetime _or_ -z **<0: Disable, 1: Enable - by default is Disabled>**
-* --debug _or_ -d **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**
+* --loglevel _or_ -l **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**
    * define the level of debugging (0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL)
 * --ascending _or_ -a **<a: ascending, d: descending>**
    * add the operation you want for ascending/descending order of the release note results retrieved from JIRA API (a: ascending, d: descending)
