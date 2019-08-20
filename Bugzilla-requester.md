@@ -19,7 +19,7 @@ Arguments:
 * --user _or_ -u **<_username for retrieving information or bugs assigned to it_>**
 * --name _or_ -n **<_add search fields to your query (e.g. -n 'resolution' -n 'qa_contact')_>**
 * --zonetime _or_ -z **<0: Disable, 1: Enable - by default is Disabled>**
-* --debug _or_ -d **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**
+* --loglevel _or_ -l **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**
    * define the level of debugging (0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL)
 * --output _or_ -o **<_custom output path_>**
 
