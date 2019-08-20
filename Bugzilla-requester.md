@@ -104,6 +104,5 @@ Arguments:
 
 Related source links:
 * [https://bugzilla.redhat.com/page.cgi?id=fields.html#target_release](https://bugzilla.redhat.com/page.cgi?id=fields.html#target_release)
-* [https://www.nlnetlabs.nl/bugs-script/page.cgi?id=quicksearch.html](https://www.nlnetlabs.nl/bugs-script/page.cgi?id=quicksearch.html)
 
 _**Note:**_ If a field/term that is defined by the user (in command prompt or in the configuration file) is not a part of the fields that are included in bug or release note reports (of the corresponding API) then it will not be exported in the AsciiDoc file.
