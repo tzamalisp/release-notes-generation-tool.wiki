@@ -19,7 +19,8 @@ To get some help of the arguments that the tool is composed of please apply one 
 * `python rlgen.py -h`
 
 ### Configuration
-Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) page (https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) to see how you can adjust the configuration file so you can access each Issue Tracking System's API and retrieve the relevant information.
+
+Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) page (https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) to see how you can adjust the configuration file so you can access successfully each Issue Tracking System's API and retrieve the relevant information.
 
 ### Logging
 The log files are stored under the _log_ folder inside the RLGen _program directory_.
@@ -33,21 +34,21 @@ In this first version of the RLGen tool, the following functionalities requested
    * Retrieving the _summary_ and the _description_ for each of the issues related to a _Release Note_.
    * _Multiple Release Notes_ including information (summary, description) about the associated issues can be requested to the API.
    * The Release Notes results can be exported in _ascending_ or _descending_ order.
-   * Information about an Issue can be fetched by requesting directly the JIRA API. This retrieved information can dynamically change each time either by adjusting the specified fields in the 'search_terms.conf' file that is located inside the 'conf' directory or by adding the extra fields you want to search for from the command prompt by calling the related _arguments_:
-      * If the actor knows an Issue's Custom Field ID (some IDs are known only by the employees of an organization), can easily retrieve the relevant information.
-   * Users' comments related to an Issue can be retrieved.
+   * Information about an Issue can be fetched by requesting directly the JIRA API. This retrieved information can dynamically change each time either by adjusting the specified fields in the _'search_terms.conf'_ file that is located inside the 'conf' directory or by adding the extra fields you want to search for from the _command prompt by calling the related arguments_:
+      * If the actor knows an Issue's _Custom Field ID_ (some IDs are known only by the employees of an organization), can easily retrieve the relevant information.
+   * _Users' comments_ related to an Issue can be retrieved.
 * Bugzilla Issue Tracking System:
-   * Retrieving fields of information for each of the issues related to a Release Note.
-   * Retrieving information about an Issue:
-      * Detailed bug information.
-      * The comments which are related to the bug.
-      * The history of the bug.
-   * Retrieving information about a User:
-      * The bugs which are assigned to the user.
-      * Detailed information about the user (such as email, username, etc.)
-   * By requesting directly the Bugzilla API the fields of the requested information can be dynamically changed by the user either by adjusting the specified fields in the 'search_terms.conf' file that is located inside the 'conf' directory or by adding the extra fields you want to search for from the command prompt by calling the related _arguments_. The fields of search can be adjusted for all the functions of the tool (release notes issues information, bug information, bug history, bug comments, user information, user-assigned bugs)
+   * Retrieving _fields of information_ for each of the issues related to a _Release Note_.
+   * Retrieving information about an _Issue_:
+      * Detailed _bug information_.
+      * The _comments_ which are related to the bug.
+      * The _history_ of the bug.
+   * Retrieving information about a _User_:
+      * The _bugs_ which are assigned to the user.
+      * Detailed _information_ about the user (such as email, username, etc.)
+   * By requesting directly the Bugzilla API the fields of the requested information can be dynamically changed by the user either by adjusting the specified fields in the _'search_terms.conf'_ file that is located inside the 'conf' directory or by adding the extra fields you want to search for from the _command prompt by calling the related arguments_. The fields of search can be adjusted for all the functions of the tool (release notes issues information, bug information, bug history, bug comments, user information, user-assigned bugs)
 * For all the functions described above, some common functionalities for both Tracking Systems have been implemented:
-   * The outcomes from each of the above processes are exported to AsciiDoc report files.
-   * The user can optionally set the level of logging (debugging) for each query.
-   * The time of report can be enabled or disabled and printed out to the filename of the AsciiDoc report.
-   * The AsciiDoc report file can be exported to every path directory the user wants. This function can be modified either from the configuration file (inside the 'conf' directory) or by calling the command line argument that is responsible for that action. If no path is specified the tool will save the AsciiDoc reports by default inside the 'release-notes-docs' directory under the main directory of the RLGen tool.
+   * The outcomes from each of the above processes are exported to _AsciiDoc_ report files.
+   * The user can optionally set the _level of logging_ (debugging) for each query.
+   * The _time of report_ can be enabled or disabled and printed out to the filename of the AsciiDoc report.
+   * The AsciiDoc report file can be exported to _every path directory_ the user wants. This function can be modified either from the configuration file (inside the 'conf' directory) or by calling the command line argument that is responsible for that action. If no path is specified the tool will save the AsciiDoc reports by default inside the 'release-notes-docs' directory under the main directory of the RLGen tool.
