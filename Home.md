@@ -47,7 +47,7 @@ In this first version of the RLGen tool, the following functionalities requested
       * Detailed information about the user (such as email, username, etc.)
    * By requesting directly the Bugzilla API the fields of the requested information can be dynamically changed by the user either by adjusting the specified fields in the 'search_terms.conf' file that is located inside the 'conf' directory or by adding the extra fields you want to search for from the command prompt by calling the related _arguments_. The fields of search can be adjusted for all the functions of the tool (release notes issues information, bug information, bug history, bug comments, user information, user-assigned bugs)
 * For all the functions described above, some common functionalities for both Tracking Systems have been implemented:
-   * The outcomes from each of the above processes are exported to an AsciiDoc report file.
+   * The outcomes from each of the above processes are exported to AsciiDoc report files.
    * The user can optionally set the level of logging (debugging) for each query.
    * The time of report can be enabled or disabled and printed out to the filename of the AsciiDoc report.
    * The AsciiDoc report file can be exported to every path directory the user wants. This function can be modified either from the configuration file (inside the 'conf' directory) or by calling the command line argument that is responsible for that action. If no path is specified the tool will save the AsciiDoc reports by default inside the 'release-notes-docs' directory under the main directory of the RLGen tool.
