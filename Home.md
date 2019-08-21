@@ -23,7 +23,7 @@ To get some help of the arguments that the tool is composed of please apply one 
 Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) page (https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) to see how you can adjust the configuration file so you can access successfully each Issue Tracking System's API and retrieve the relevant information.
 
 ### Logging
-The log files are stored under the _log_ folder inside the RLGen _program directory_.
+The log files are stored by default under the _log_ folder inside the RLGen _program directory_.
 
 # Latest Versions
 
