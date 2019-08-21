@@ -50,4 +50,4 @@ In this first version of the RLGen tool, the following functionalities requested
    * The outcomes from each of the above processes are exported to an AsciiDoc report file.
    * The user can optionally set the level of logging (debugging) for each query.
    * The time of report can be enabled or disabled and printed out to the filename of the AsciiDoc report.
-   * The AsciiDoc report file can be exported to every path directory the user wants. This function can be modified either from the configuration file (inside the 'conf' directory) or by calling the command line argument that is responsible for that action.
+   * The AsciiDoc report file can be exported to every path directory the user wants. This function can be modified either from the configuration file (inside the 'conf' directory) or by calling the command line argument that is responsible for that action. If no path is specified the tool will save the AsciiDoc reports by default inside the 'release-notes-docs' directory under the main directory of the RLGen tool.
