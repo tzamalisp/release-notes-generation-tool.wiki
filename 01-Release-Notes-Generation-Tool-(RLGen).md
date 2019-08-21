@@ -35,6 +35,7 @@ In this first version of the RLGen tool, the following functionalities requested
    * _Multiple Release Notes_ including information (summary, description) about the associated issues can be requested to the API.
    * The Release Notes results can be exported in _ascending_ or _descending_ order.
    * Information about an Issue can be fetched by requesting directly the JIRA API. This retrieved information can dynamically change each time either by adjusting the specified fields in the _'search_terms.conf'_ file that is located inside the 'conf' directory or by adding the extra fields you want to search for from the _command prompt by calling the related arguments_:
+      * If the actor knows the field name of search, she can easily retrieve the related information.
       * If the actor knows an Issue's _Custom Field ID_ (some IDs are known only by the employees of an organization), can easily retrieve the relevant information.
    * _Users' comments_ related to an Issue can be retrieved.
 * Bugzilla Issue Tracking System:
