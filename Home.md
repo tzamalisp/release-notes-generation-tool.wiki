@@ -9,22 +9,25 @@ As the RLGen tool queries request straight away the JIRA and the Bugzilla Issue 
 
 ### Installation/Run
 
-RLGen is easy to use. The only thing to run the tool is to fulfill the requirements described above and to Clone or Download it via Github to your local computer. Then you have to head to the directory where the `rlgen.py` is located and run the Python script with the appropriate arguments for each Issue Tracking System (JIRA or Bugzilla). These arguments are presented for each system correspondingly to the following links:
+RLGen is easy to use. To run the tool you have to fulfill the requirements described above and Clone or Download it from the Github repository to your local computer. Then you have to head to the directory where the `rlgen.py` is located and run the Python script with the appropriate arguments for each Issue Tracking System (JIRA or Bugzilla). These arguments are presented for each system correspondingly to the following links:
 * JIRA: https://github.com/tzamalisp/release-notes-generation-tool/wiki/JIRA-requester
 * Bugzilla: https://github.com/tzamalisp/release-notes-generation-tool/wiki/Bugzilla-requester
 
 ### Help
-To get some help of the arguments that compose the tool please apply one of the following lines to your command line prompt:
+To get some help of the arguments that the tool is composed of please apply one of the following lines to your command line prompt:
 * `python rlgen.py --help`
 * `python rlgen.py -h`
 
 ### Configuration
-**Note 1:** Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) page (https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) to see how you can adjust the configuration file so you can access each Issue Tracking System's API and retrieve the relevant information.
+Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) page (https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) to see how you can adjust the configuration file so you can access each Issue Tracking System's API and retrieve the relevant information.
 
 ### Logging
 The log files are stored under the _log_ folder inside the RLGen _program directory_.
 
 # Latest Versions
 ### v1.0
-In this version, the following functionalities have been developed:
-* 
+In this version, the following functionalities have been developed for each Issue Tracking System:
+* JIRA:
+   * Retrieving the summary and the description of the issues related to a Release Note.
+   * Multiple Release Notes including information about the associated issues can be requested to the API.
+   * Information about an Issue can be fetched by requesting the JIRA API. This information can dynamically change each time either by adjusting the specified fields in the 'search_terms.conf' file that is located inside the 'conf' directory or by adding 
