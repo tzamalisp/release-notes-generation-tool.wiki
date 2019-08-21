@@ -9,17 +9,22 @@ As the RLGen tool queries request straight away the JIRA and the Bugzilla Issue 
 
 ### Installation/Run
 
-RLGen is easy to use. The only thing to run the tool is to fulfill the requirements described above and to Clone or Download it via Github to your local computer. Then you can 
+RLGen is easy to use. The only thing to run the tool is to fulfill the requirements described above and to Clone or Download it via Github to your local computer. Then you have to head to the directory where the `rlgen.py` is located and run the Python script with the appropriate arguments for each Issue Tracking System (JIRA or Bugzilla). These arguments are presented for each system correspondingly to the following links:
+* JIRA: https://github.com/tzamalisp/release-notes-generation-tool/wiki/JIRA-requester
+* Bugzilla: https://github.com/tzamalisp/release-notes-generation-tool/wiki/Bugzilla-requester
 
 ### Help
-To get some help of the arguments that compose the tool please apply the following one of the following lines to your command line prompt:
+To get some help of the arguments that compose the tool please apply one of the following lines to your command line prompt:
 * `python rlgen.py --help`
 * `python rlgen.py -h`
 
-**Note 1:** Check the Configuration page to see how you can adjust the configuration file so you can access the APIs.
+### Configuration
+**Note 1:** Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) page (https://github.com/tzamalisp/release-notes-generation-tool/wiki/Configuration) to see how you can adjust the configuration file so you can access each Issue Tracking System's API and retrieve the relevant information.
 
-**Note 2:** The log files are stored under the _log_ folder inside the RLGen _program directory_.
+### Logging
+The log files are stored under the _log_ folder inside the RLGen _program directory_.
 
-#v1.0
+# Latest Versions
+### v1.0
 In this version, the following functionalities have been developed:
 * 
