@@ -22,7 +22,7 @@ To get some help of the arguments that the tool is composed of please apply one 
 
 ### Authentication/Configuration
 
-Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-tool/wiki/02-Configuration) page (https://github.com/tzamalisp/release-notes-generation-tool/wiki/02-Configuration) to see how you can adjust the configuration file so you can access successfully each Issue Tracking System's API and retrieve the relevant information.
+Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-tool/wiki/02-Authentication-and-Configuration) page (https://github.com/tzamalisp/release-notes-generation-tool/wiki/02-Authentication-and-Configuration) to see how you can adjust the configuration file so you can access successfully each Issue Tracking System's API and retrieve the relevant information.
 
 ### Logging
 
