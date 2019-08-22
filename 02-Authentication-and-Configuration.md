@@ -58,7 +58,7 @@ The user authentication configuration file is based inside the _conf_ directory 
 * api_key = XXxxxxxXXXxxxXXXXXxXXXXXasasjDF
 
 [path]
-* directory = Desktop/release-notes
+* directory = path/to/the/directory/you/want/the/release/note/report/to/be/saved
 
 # Search Fields Configuration File
 
