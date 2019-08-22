@@ -20,7 +20,7 @@ To access the JIRA API you have to set up the following inside the **'conf/confi
 * Access Token: You have to fill the **`access_token`** key inside the _config.conf_ file under the _[jira_oauth]_ field
 * Access Token Secret: You have to fill the **`access_token_secret`** key inside the _config.conf_ file under the _[jira_oauth]_ field
 * Consumer Key: You have to fill the **`consumer_key`** key inside the _config.conf_ file under the _[jira_oauth]_ field
-* **key_cert data:** You have to replace the **key_cert.crt.sample** with a '**key_cert.***' file (and filename), where '*' depicts that the available formats of the _key_cert_ are the following: _.pem, .cer, .crt, .txt, .key_. The `_key_cert_` file must be located inside the main directory of the RLGen tool where the `rlgen.py` script is located too.
+* **key_cert data:** You have to replace the **key_cert.crt.sample** with a 'key_cert.*' file (and filename), where * depicts that the available formats of the _key_cert_ are the following: _.pem, .cer, .crt, .txt, .key_. The `_key_cert_` file must be located inside the main directory of the RLGen tool where the `rlgen.py` script is located too.
 
 ## Authentication Configuration File
 
