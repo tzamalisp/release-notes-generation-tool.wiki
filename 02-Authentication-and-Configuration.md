@@ -9,7 +9,7 @@ To achieve full access to the API the usage of a personal API key is necessary. 
 
 ## JIRA - Credentials to access the API
 
-#### Basic Authorization
+#### Basic Authentication
 
 
 #### oAuth
