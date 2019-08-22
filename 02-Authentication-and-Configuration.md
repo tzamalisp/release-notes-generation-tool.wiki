@@ -1,5 +1,7 @@
 # Authentication Configuration File
 
+To access the APIs you have to first adjust the 
+
 ## Bugzilla - Credentials to access the API
 
 In order to access the API data, a personal account needs to be created. The registration to each organization's Bugzilla issues is provided by the Bugzilla API Service: https://bugzilla.OrganizationLinkInBugzillaAPI (e.g. for Red Hat: [https://bugzilla.redhat.com](https://bugzilla.redhat.com))
@@ -13,7 +15,7 @@ To achieve full access to the API the usage of a personal API key is necessary. 
 
 
 #### oAuth
-To access the JIRA API you have to set up the following:
+To access the JIRA API you have to set up the following inside the **'conf/config.conf'** file. :
 * Access Token: You have to fill the **`access_token`** key inside the _config.conf_ file under the _[jira_oauth]_ field
 * Access Token Secret: You have to fill the **`access_token_secret`** key inside the _config.conf_ file under the _[jira_oauth]_ field
 * Consumer Key: You have to fill the **`consumer_key`** key inside the _config.conf_ file under the _[jira_oauth]_ field
