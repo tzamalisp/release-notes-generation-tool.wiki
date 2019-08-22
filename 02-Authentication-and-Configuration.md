@@ -9,6 +9,16 @@ To achieve full access to the API the usage of a personal API key is necessary. 
 
 ## JIRA - Credentials to access the API
 
+#### Basic Authorization
+
+
+#### oAuth
+To access the JIRA API you have to set up the following:
+* Access Token: You have to fill the **`access_token`** key inside the _config.conf_ file under the _[jira_oauth]_ field
+* Access Token Secret: You have to fill the **`access_token_secret`** key inside the _config.conf_ file under the _[jira_oauth]_ field
+* Consumer Key: You have to fill the **`consumer_key`** key inside the _config.conf_ file under the _[jira_oauth]_ field
+* **key_cert data:** You have to replace the **key_cert.crt.sample** with a '**key_cert.***' file (and filename), where '*' depicts that the available formats of the _key_cert_ are the following: _.pem, .cer, .crt, .txt, .key_. The `_key_cert_` file must be located inside the main directory of the RLGen tool where the `rlgen.py` script is located too.
+
 ## Authentication Configuration File
 
 The user authentication configuration file is based inside the _conf_ directory of RLGen tool. First of all, you have to rename the *'config.conf.sample'* file to *'config.conf'*. Then, you have to adjust the corresponding fields of the configuration file to access and query the relevant Bug Tracking System. **Below you can see the fields you can adjust to access the JIRA or the Bugzilla API, including some examples:**
