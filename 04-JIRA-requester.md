@@ -20,19 +20,23 @@ Arguments:
 ### Examples
 
 **Release Notes:**
-* python rlgen.py --tracker j --release '5.backlog.GA' --function r
-* python rlgen.py --tracker j --release '5.backlog.GA' 'httpd 2.4.backlog.GA' --function r
+* `python rlgen.py --tracker j --release '5.backlog.GA' --function r`
+* `python rlgen.py --tracker j --release '5.backlog.GA' 'httpd 2.4.backlog.GA' --function r`
+
+**Release Notes with results in Ascending/Descending order**
+* `ascending: python rlgen.py --tracker j --release '5.backlog.GA' --function r --ascending a`
+* `descending: python rlgen.py --tracker j --release '5.backlog.GA' --function r --ascending d`
 
 **Bug Information:**
-* python rlgen.py --tracker j --issue JBCS-535 --function b
+* `python rlgen.py --tracker j --issue JBCS-535 --function b`
 
 **Bug Information by adding custom field search terms by user input from terminal:**
-* python rlgen.py --tracker j --issue JBCS-535 --function b --name 'TestFieldUserInput' --name 'TestFieldUserInput2' --customid 12311940 12310840
+* `python rlgen.py --tracker j --issue JBCS-535 --function b --name 'TestFieldUserInput' --name 'TestFieldUserInput2' --customid 12311940 12310840`
 
 **Bug Information by adding simple search terms by user input from terminal:**
-* python rlgen.py --tracker j --issue JBCS-535 --function b --searchterms 'worklog' 'progress'
+* `python rlgen.py --tracker j --issue JBCS-535 --function b --searchterms 'worklog' 'progress'`
 
 **Bug Comments:**
-* python rlgen.py --tracker j --issue JBCS-535 --function c
+* `python rlgen.py --tracker j --issue JBCS-535 --function c`
 
 _**Note:**_ If a field/term that is defined by the user (in command prompt or in the configuration file) is not a part of the fields that are included in bug or release note reports (of the corresponding API) then it will not be exported in the AsciiDoc file.
