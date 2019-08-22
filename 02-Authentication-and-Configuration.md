@@ -26,39 +26,39 @@ To access the JIRA API you have to set up the following inside the **'conf/confi
 
 The user authentication configuration file is based inside the _conf_ directory of RLGen tool. First of all, you have to rename the *'config.conf.sample'* file to *'config.conf'*. Then, you have to adjust the corresponding fields of the configuration file to access and query the relevant Bug Tracking System. **Below you can see the fields you can adjust to access the JIRA or the Bugzilla API, including some examples:**
 
-`[author]`
-`* firstname = John`
-`* lastname = Doe`
-`* email = user@ceid.example.gr`
+[author]
+* firstname = John
+* lastname = Doe
+* email = user@ceid.example.gr
 
-`[jira_hosting_server]`
-`* server = https://issues.example.com/`
+[jira_hosting_server]
+* server = https://issues.example.com/
 
-`[jira_basic_auth]`
-`* username = user_example`
-`* password = XXxxxXXxX@1234`
+[jira_basic_auth]
+* username = user_example
+* password = XXxxxXXxX@1234
 
-`[jira_oauth]`
-`* access_token =`
-`* access_token_secret =`
-`* consumer_key =`
+[jira_oauth]
+* access_token =
+* access_token_secret =
+* consumer_key =
 
-`[jira_kerberos]`
-`* kerberos = True/False`
+[jira_kerberos]
+* kerberos = True/False
 
-`[jira_kerberos_options]`
-`* mutual_authentication = DISABLED/ENABLED`
+[jira_kerberos_options]
+* mutual_authentication = DISABLED/ENABLED
 
-`[bugzilla_basic_auth]`
-`* company = example.com`
-`* username = xxx`
-`* password = xxxxxx`
+[bugzilla_basic_auth]
+* company = example.com
+* username = xxx
+* password = xxxxxx
 
-`[bugzilla_oauth]`
-`* api_key = XXxxxxxXXXxxxXXXXXxXXXXXasasjDF`
+[bugzilla_oauth]
+* api_key = XXxxxxxXXXxxxXXXXXxXXXXXasasjDF
 
-`[path]`
-`* directory = path/to/the/directory/you/want/the/release/note/report/to/be/saved`
+[path]
+* directory = path/to/the/directory/you/want/the/release/note/report/to/be/saved
 
 # Search Fields Configuration File
 
