@@ -118,7 +118,7 @@ To search for specific fields, a configuration file has been created. This file 
    * field: `[jira_fields]`
    * key: `search_list`
 
-* Target Release Notes Information. The key of this field is the pre-specified name of the Custom Field "Target Release" in Jira API which returns Issues related to a Release Note. It is suggested to no be modified:
+* Target Release Notes Information. The key of this field is the prespecified name of the Custom Field "Target Release" in Jira API which returns Issues related to a Release Note. It is suggested to no be modified:
    * field: `[jira_target_release]`
    * key: `search_list`
 
