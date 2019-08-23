@@ -25,7 +25,7 @@ _A mandatory part_ here is that the **`company`** key of the `[bugzilla_basic_au
 To access the Jira API a registration to the organization's Jira dashboard or to its applications, communities, support, and more is a necessary step. Please, contact with the organization's JIRA administrators to give you the appropriate permissions, which may differ from organization to organization based on their internal regulations. Then, based on which method will be used to connect with the tool to the Issue Tracking System, you have to set up the following configuration parts inside the **'conf/config.conf'** file.
 
 #### Server Configuration
-The most necessary part you have first to do is to set up the Server Configuration settings. This can be achieved by filling the **`server`** key under the `[jira_hosting_server]` field of the configuration file with the appropriate URL of the organization's dashboard. Please, do not forget to apply the '/' character at the end of the URL (e.g. https://issues.example.com/).
+The most necessary part you have first to do is to set up the Server Configuration settings. This can be achieved by filling the **`server`** key under the `[jira_hosting_server]` field of the configuration file with the appropriate URL of the organization's dashboard. _Please, do not forget to apply the '/' character at the end of the URL_ (e.g. https://issues.example.com/).
 
 #### Basic Authentication
 The **`server`** key of the _[jira_hosting_server]_ field must be filled up with the organization's Jira URL (check the _Server Configuration_ section). That is a _mandatory step_ before continuing to the Basic Authentication settings. After that, the following fields have to be set up:
