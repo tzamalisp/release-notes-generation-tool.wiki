@@ -4,7 +4,7 @@ Below are presented all the features that come with the querying of the Bugzilla
 Arguments:
 * `--tracker _or_ -t <tracker: b>`
    * Select the tracker: in this case, Bugzilla.
-* `--release <release_name>` 
+* `--release _or_ -r <'release_name'> <'release_name'>` 
    * Define the releases you want to search for related issues.
    * Αdd each Target Release Name separated with SPACE character, inside quotes.
 * `--issue _or_ -i <issue ID>`
@@ -19,7 +19,7 @@ Arguments:
       * `h`: bug history (can be used with the `--issue` argument)
       * `a`: user assigned bugs (can be used with the `--user` argument)
       * `u`: user information (can be used with the `--issue` argument)
-* `--name _or_ -n <add extra search fields to your query>`
+* `--name _or_ -n <'field'>  --name  _or_ -n <field>`
    * Define extra terms you want to search for beyond these that are declared in the `search_terms.conf` configuration file.
    * e.g. --name 'resolution' --name 'qa_contact'
 * `--zonetime _or_ -z <integer values: 0, 1>`
@@ -30,6 +30,8 @@ Arguments:
    * 0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL
 * `--output _or_ -o <custom output path>`
    * Declare a custom path for exporting the AsciiDoc file of the current report.
+* --help or -h
+   * Getting help about the functionalities of the tool.
 
 ### Examples
 **release notes:**
