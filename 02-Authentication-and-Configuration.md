@@ -113,7 +113,7 @@ To search for specific fields, a configuration file has been created. This file 
 
 Some of the most basic used fields in Bugzilla API queries are presented in the Table of the [03 Bugzilla requester](https://github.com/tzamalisp/release-notes-generation-tool/wiki/03-Bugzilla-requester) page.
 
-**Note:** The '*error*' and '*message*' terms must never be deleted from the keys where they are pre-specified by the tool.
+**Note:** The '*error*' and '*message*' terms must never be deleted from the keys where they are prespecified by the tool.
 
 ### Jira - Search Fields
 * Information about an Issue. No custom fields must be declared at this field:
