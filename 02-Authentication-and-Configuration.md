@@ -83,10 +83,50 @@ Below you can see the fields you can adjust in the configuration file to access 
 
 # Search Fields Configuration File
 
-To search for specific fields, a configuration file has been created. This file declares some of the fields information the different functions of the tool collects from the Issue Tracking Systems. This file is the **`search_terms.conf`** located inside the `conf` directory of the tool. The search terms can easily be changed by the user anytime.
+To search for specific fields, a configuration file has been created. This file declares some of the fields information the different functions of the tool collects from the Issue Tracking Systems. This file is the **`search_terms.conf`** located inside the `conf` directory of the tool. The search terms can easily be changed by the user anytime. _The pattern that must be followed for adding a new search field (or remove it) is each term to be separated with the next one by a comma and the SPACE character_ (e.g. `summary, assigned_to, target_release`). The sections below present the fields with the relevant keys where the terms can be adjusted to the configuration file for each RLGen function.
 
-## Bugzilla - Search Fields
+### Bugzilla - Search Fields
 
-The '*error*' and '*message*' terms must never be deleted.
+* Information about Issues which are related to Release Notes:
+   * field: `[bugzilla_target_release]`
+   * key: `search_list`
 
-## Jira - Search Fields
+* Information about an Issue. The custom fields start with the 'cf_' prefix:
+   * field: `[bugzilla_bug]`
+   * key: `search_list`
+
+* Information about the bugs which are assigned to a specified user:
+   * field: `[bugzilla_user_assigned_bugs]`
+   * key: `search_list`
+
+* Information about the history of a bug:
+   * field: `[bugzilla_bug_history]`
+   * key: `search_list`
+
+* Information about the comments which are related to a bug:
+   * field: `[bugzilla_comments]`
+   * key: `search_list`
+
+* Detailed information about the user:
+   * field: `[bugzilla_user_info]`
+   * key: `search_list`
+
+**Note:** The '*error*' and '*message*' terms must never be deleted from the keys where they are pre-specified by the tool.
+
+### Jira - Search Fields
+* Information about an Issue. No custom fields must be declared at this field:
+   * field: `[jira_fields]`
+   * key: `search_list`
+
+* Target Release Notes Information. The key of this field is the pre-specified name of the Custom Field "Target Release" in Jira API which returns Issues related to a Release Note. It is suggested to no be modified:
+   * field: `[jira_target_release]`
+   * key: `search_list`
+
+* Defining the Custom Fields to search for inside of an Issue. Here, the number of the terms of the name key must be the same with that of id key. That is because a tuple is created and the function of searching the custom field correlates the key with the name that is defined by the user.
+   * field: `[jira_custom_fields]`
+   * key: `name`
+   * key: `id`
+
+* Information about the comments which are related with an Issue are retrieved by the terms of this field:
+   * field: `[jira_comments]`
+   * key: `search_list`
