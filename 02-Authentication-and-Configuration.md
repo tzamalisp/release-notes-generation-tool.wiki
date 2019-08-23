@@ -21,18 +21,18 @@ The next step is to
 To access the Jira API a registration to the organization's Jira dashboard or to its applications, communities, support, and more is a necessary step. Please, contact with the organization's JIRA administrators to give you the appropriate permissions, which may differ from organization to organization based on their internal regulations. Then, based on which method will be used to connect with the tool to the Issue Tracking System, you have to set up the following configuration parts inside the **'conf/config.conf'** file.
 
 #### Server Configuration
-The most necessary part you have first to do is to set up the Server Configuration settings. This can be achieved by filling the **`server`** key under the _[jira_hosting_server]_ field of the configuration file with the appropriate URL of the organization's dashboard. Please, do not forget to apply the '/' character at the end of the URL (e.g. https://issues.example.com/).
+The most necessary part you have first to do is to set up the Server Configuration settings. This can be achieved by filling the **`server`** key under the `[jira_hosting_server]` field of the configuration file with the appropriate URL of the organization's dashboard. Please, do not forget to apply the '/' character at the end of the URL (e.g. https://issues.example.com/).
 
 #### Basic Authentication
 The **`server`** key of the _[jira_hosting_server]_ field must be filled up with the organization's Jira URL (check the _Server Configuration_ section). That is a _mandatory step_ before continuing to the Basic Authentication settings. After that, the following fields have to be set up:
-* Username: You have to fill the **`username`** key inside the _config.conf_ file under the _[jira_basic_auth]_ field
-* Password: You have to fill the **`password`** key inside the _config.conf_ file under the _[jira_basic_auth]_ field
+* Username: You have to fill the **`username`** key inside the _config.conf_ file under the `[jira_basic_auth]` field
+* Password: You have to fill the **`password`** key inside the _config.conf_ file under the `[jira_basic_auth]` field
 
 #### oAuth
 _A mandatory part_ here is that the **`server`** key of the _[jira_hosting_server]_ field must be filled up with the organization's Jira URL (check the _Server Configuration_ section). Then, the next fields have to be set up with the appropriate information:
-* Access Token: You have to fill the **`access_token`** key inside the _config.conf_ file under the _[jira_oauth]_ field
-* Access Token Secret: You have to fill the **`access_token_secret`** key inside the _config.conf_ file under the _[jira_oauth]_ field
-* Consumer Key: You have to fill the **`consumer_key`** key inside the _config.conf_ file under the _[jira_oauth]_ field
+* Access Token: You have to fill the **`access_token`** key inside the _config.conf_ file under the `[jira_oauth]` field
+* Access Token Secret: You have to fill the **`access_token_secret`** key inside the _config.conf_ file under the `[jira_oauth]` field
+* Consumer Key: You have to fill the **`consumer_key`** key inside the _config.conf_ file under the `[jira_oauth]` field
 * **key_cert data:** You have to replace the **key_cert.crt.sample** with a 'key_cert.*' file (and filename), where * depicts that the available formats of the _key_cert_ are the following: _.pem, .cer, .crt, .txt, .key_. The `_key_cert_` file must be located inside the main directory of the RLGen tool where the `rlgen.py` script is located too.
 
 #### Kerberos
