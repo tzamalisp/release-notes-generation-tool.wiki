@@ -2,16 +2,16 @@
 Below are presented all the features that come with the querying of the Bugzilla API with the RLGen tool.
 
 Arguments:
-* `--tracker _or_ -t **<tracker: b>**`
+* `--tracker _or_ -t <tracker: b>`
    * Select the tracker: in this case, Bugzilla.
-* `--release **<_release_name>**` 
+* `--release <release_name>` 
    * Define the releases you want to search for related issues.
    * Αdd each Target Release Name separated with SPACE character, inside quotes.
-* `--issue _or_ -i **<issue ID>**`
+* `--issue _or_ -i <issue ID>`
    * Define the issue you want to retrieve information for.
-* `--user _or_ -u **<username for retrieving information or bugs assigned to it>**`
+* `--user _or_ -u <username for retrieving information or bugs assigned to it>`
    * Define the user you want to retrieve information for.
-* `--function _or_ -f **<function>**`
+* `--function _or_ -f <function>`
    * Define the function you want yo use with the appropriate arguments
       * `r`: releases (can be used with the `--release` argument)
       * `b`: bug information (can be used with the `--issue` argument)
@@ -19,13 +19,16 @@ Arguments:
       * `h`: bug history (can be used with the `--issue` argument)
       * `a`: user assigned bugs (can be used with the `--user` argument)
       * `u`: user information (can be used with the `--issue` argument)
-* `--name _or_ -n **<add search fields to your query (e.g. --name 'resolution' --name 'qa_contact')>**`
+* `--name _or_ -n <add extra search fields to your query>`
    * Define extra terms you want to search for beyond these that are declared in the `search_terms.conf` configuration file.
-* `--zonetime _or_ -z **<0: Disable, 1: Enable>**`
+   * e.g. --name 'resolution' --name 'qa_contact'
+* `--zonetime _or_ -z <integer values: 0, 1>`
    * Enable/Disable the recording of the Report Time in the filename. By default is Disabled.
-* `--loglevel _or_ -l **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**`
-   * define the level of debugging (0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL).
-* `--output _or_ -o **<custom output path>**`
+   * 0: Disable, 1: Enable
+* `--loglevel _or_ -l <integer values: 0, 1, 2, 3, 4>`
+   * Define the level of debugging.
+   * 0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL
+* `--output _or_ -o <custom output path>`
    * Declare a custom path for exporting the AsciiDoc file of the current report.
 
 ### Examples
