@@ -14,9 +14,11 @@ Arguments:
    * `b`: bug information (can be used with the `--issue` argument)
    * `c`: bug comments (can be used with the `--issue` argument)
 * `--name -n <'custom field name 01'> --name -n <'custom field name 02'>`
+   * Define the extra _Custom Field Names_ you want to search for beyond these that are declared in the `search_terms.conf` file. Each Custom Field Name must be _inside quotes_ and the number of the _Names_ must be _equal_ to the number of the _Custom Field IDs_ you will see below.
 * `--customid -c <ID 01> <ID 02>`
+   * Define the extra _Custom Field IDs_ you want to search for beyond these that are declared in the `search_terms.conf` file. Each Custom Field ID must be an _integer_ and the number of the _IDs_ must be _equal_ to the number of the _Custom Field Names_ you saw above.
 * `--searchterms -s <'term 01'> <'term 02'>`
-   * Define extra terms you want to search for beyond these that are declared in the `search_terms.conf` 
+   * Define the extra terms you want to search for beyond these that are declared in the `search_terms.conf` file
 * `--zonetime -z <integer values: 0, 1>`
    * Enable/Disable the recording of the Report Time in the filename. By default is Disabled.
    * 0: Disable, 1: Enable
