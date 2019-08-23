@@ -83,7 +83,7 @@ Below you can see the fields you can adjust in the configuration file to access 
 
 # Search Fields Configuration File
 
-To search for specific fields
+To search for specific fields, a configuration file has been created. This file declares some of the fields information the different functions of the tool collects from the Issue Tracking Systems. This file is the **`search_terms.conf`** located inside the `conf` directory of the tool. The search terms can easily be changed by the user anytime.
 
 ## Bugzilla - Search Fields
 
