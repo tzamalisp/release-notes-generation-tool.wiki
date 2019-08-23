@@ -1,4 +1,4 @@
-# Authentication Configuration File
+## Authentication Configuration File
 To access the [Bugzilla](https://www.bugzilla.org/) and [Jira](https://www.atlassian.com/software/jira) APIs with the tool you have to first take the appropriate permissions by each organization to the corresponding Issue Tracking System's API. Below are presented the methods of how to gain access to APIs via the RLGen tool. The next step is adjusting the configuration file that the RLGen tool uses to connect to the related API.
 
 The user authentication configuration file is based inside the _conf_ directory of the RLGen tool. First of all, you have to rename the *'config.conf.sample'* file to *'config.conf'*. Then, you have to adjust the corresponding fields of the configuration file to access and query the corresponding Bug Tracking System. The following sections describe all the processes of how to adjust the configuration file so the access to the Issue Tracking Systems will be achieved.
@@ -38,7 +38,7 @@ _A mandatory part_ here is that the **`server`** key of the _[jira_hosting_serve
 #### Kerberos
 Even though the Kerberos fields are included inside the _config.conf_ file, the function for that method of Authentication is under construction and it will be available to a next release.
 
-## Authentication Configuration File - Sample
+### Authentication Configuration File - Sample
 Below you can see the fields you can adjust in the configuration file to access the Jira or the Bugzilla API, including some examples:
 
 [author]
