@@ -1,21 +1,32 @@
+### Features when querying the Bugzilla API
+Below are presented all the features that come with the querying of the Jira API with the RLGen tool.
+
 Arguments:
-* --tracker _or_ -t **<_tracker: j_>**
-* --release
-   * add each Target Release Name separated with SPACE character, inside quotes
-* --issue _or_ -i **<_issue ID_>**
-* --function _or_ -f **<_function_>**
-   * _r: releases_
-   * _b: bug information_
-   * _c: bug comments_
-* --name _or_ -n:
-* --customid _or_ -c:
-* --searchterms _or_ -s:
-* --zonetime _or_ -z **<0: Disable, 1: Enable - by default is Disabled>**
-* --loglevel _or_ -l **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**
-   * define the level of debugging (0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL)
-* --ascending _or_ -a **<a: ascending, d: descending>**
-   * add the operation you want for ascending/descending order of the release note results retrieved from JIRA API (a: ascending, d: descending)
-* --output _or_ -o **<_custom output path_>**
+* `--tracker -t <tracker: j>`
+   * Select the tracker: in this case, Jira.
+* `--release -r <'release_name 01'> <'release_name 02'>`
+   * Define the releases you want to search for related issues.
+   * Αdd each Target Release Name separated with SPACE character, inside quotes.
+* `--issue -i <issue ID>`
+   * Define the issue you want to retrieve information for.
+* `--function -f <function>`
+   * `r`: releases (can be used with the `--release` argument)
+   * `b`: bug information (can be used with the `--issue` argument)
+   * `c`: bug comments (can be used with the `--issue` argument)
+* `--name -n <'custom field name 01'> --name -n <'custom field name 02'>`
+* `--customid -c <ID 01> <ID 02>`
+* `--searchterms -s <'term 01'> <'term 02'>`
+   * Define extra terms you want to search for beyond these that are declared in the `search_terms.conf` 
+* `--zonetime -z <integer values: 0, 1>`
+   * Enable/Disable the recording of the Report Time in the filename. By default is Disabled.
+   * 0: Disable, 1: Enable
+* `--loglevel -l <integer values: 0, 1, 2, 3, 4>`
+   * Define the level of debugging.
+   * 0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL
+* `--output -o <custom output path>`
+   * Declare a custom path for exporting the AsciiDoc file of the current report.
+* --help -h
+   * Getting help about the functionalities of the tool.
 
 ### Examples
 
