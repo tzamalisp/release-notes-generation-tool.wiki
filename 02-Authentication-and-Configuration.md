@@ -79,6 +79,8 @@ Below you can see the fields you can adjust in the configuration file to access 
 [path]
 * directory = path/to/the/directory/you/want/the/release/note/report/to/be/saved
 
+**Note:** By filling the `directory` key under the `[path]` field you can set up a default path directory where all the reports that are yielded by the tool can be saved to.
+
 # Search Fields Configuration File
 
 To search for specific fields
