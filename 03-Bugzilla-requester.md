@@ -9,8 +9,8 @@ Arguments:
    * Αdd each Target Release Name separated with SPACE character, inside quotes.
 * `--issue -i <issue ID>`
    * Define the issue you want to retrieve information for.
-* `--user -u <username for retrieving information or bugs assigned to it>`
-   * Define the user you want to retrieve information for.
+* `--user -u <username>`
+   * Define the user for whom you want to retrieve information.
 * `--function -f <function>`
    * Define the function you want yo use with the appropriate arguments
       * `r`: releases (can be used with the `--release` argument)
@@ -19,8 +19,8 @@ Arguments:
       * `h`: bug history (can be used with the `--issue` argument)
       * `a`: user assigned bugs (can be used with the `--user` argument)
       * `u`: user information (can be used with the `--issue` argument)
-* `--name -n <'field 01'> --name -n <field 02>`
-   * Define extra terms you want to search for beyond these that are declared in the `search_terms.conf` configuration file.
+* `--name -n <'field 01'> --name -n <'field 02'>`
+   * Define the extra terms you want to search for, inside quotes, beyond these that are declared in the `search_terms.conf` configuration file.
    * e.g. --name 'resolution' --name 'qa_contact'
 * `--zonetime -z <integer values: 0, 1>`
    * Enable/Disable the recording of the Report Time in the filename. By default is Disabled.
