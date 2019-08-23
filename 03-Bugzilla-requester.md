@@ -1,21 +1,21 @@
 Arguments:
-* --tracker _or_ -t **<_tracker: b_>**
-* --release **<_relase_name_>**
+* `--tracker _or_ -t **<tracker: b>**`
+* `--release **<_elase_name>**`
    * add each Target Release Name separated with SPACE character, inside quotes
-* --issue _or_ -i **<_issue ID_>**
-* --function _or_ -f **<_function_>**
-   * _r: releases_
-   * _b: bug information_
-   * _c: bug comments_
-   * _h: bug history_
-   * _a: user assigned bugs_
-   * _u: user information_
-* --user _or_ -u **<_username for retrieving information or bugs assigned to it_>**
-* --name _or_ -n **<_add search fields to your query (e.g. -n 'resolution' -n 'qa_contact')_>**
-* --zonetime _or_ -z **<0: Disable, 1: Enable - by default is Disabled>**
-* --loglevel _or_ -l **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**
+* `--issue _or_ -i **<issue ID>**`
+* `--user _or_ -u **<username for retrieving information or bugs assigned to it>**`
+* `--function _or_ -f **<function>**`
+   * r: releases (can be used with the `--release` argument)
+   * b: bug information (can be used with the `--issue` argument)
+   * c: bug comments (can be used with the `--issue` argument)
+   * h: bug history (can be used with the `--issue` argument)
+   * a: user assigned bugs (can be used with the `--user` argument)
+   * u: user information (can be used with the `--issue` argument)
+* `--name _or_ -n **<add search fields to your query (e.g. --name 'resolution' --name 'qa_contact')>**`
+* `--zonetime _or_ -z **<0: Disable, 1: Enable - by default is Disabled>**`
+* `--loglevel _or_ -l **<e.g. 0: DEBUG, 1: INFO, 2: WARNING>**`
    * define the level of debugging (0: DEBUG, 1: INFO, 2: WARNING, 3: ERROR, 4: CRITICAL)
-* --output _or_ -o **<_custom output path_>**
+* `--output _or_ -o **<custom output path>**`
 
 ### Examples
 **release notes:**
