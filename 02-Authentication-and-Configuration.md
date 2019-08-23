@@ -17,7 +17,7 @@ After registering to the organization's Bugzilla dashboard, the following fields
 * Password: You have to fill the **`password`** key inside the __config.conf__ file under the `[bugzilla_basic_auth]` field
 
 #### oAuth
-_A mandatory part_ here is that the **`company`** key of the _[bugzilla_basic_auth]_ field must be filled up with the organization's URL before setting up the API Key (as shown in the above section). Thus, the following fields have to be completed with the necessary information:
+_A mandatory part_ here is that the **`company`** key of the `[bugzilla_basic_auth]` field must be filled up with the organization's URL before setting up the API Key (as shown in the above section). Thus, the following fields have to be completed with the necessary information:
 * Organization URL: You have to fill the **`company`** key inside the __config.conf__ file under the `[bugzilla_basic_auth]` field
 * Organization URL: You have to fill the **`api_key`** key inside the __config.conf__ file under the `[bugzilla_oauth]` field
 
