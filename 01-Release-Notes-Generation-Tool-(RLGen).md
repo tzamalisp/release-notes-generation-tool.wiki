@@ -4,15 +4,15 @@ The code in this repository was written for Google Summer of Code 2019 project f
 
 ### Requirements
 
-As the RLGen tool queries request directly the JIRA and the Bugzilla Issue Tracking Systems, the only requirements are the following:
+As the RLGen tool queries request directly the Jira and the Bugzilla Issue Tracking Systems, the only requirements are the following:
 * **Python 3.x**: I suggest run Python with the interpreter that comes with the installation of Anaconda/Conda Distribution, which is an Open Source (and of course free to use) distribution of the Python (and R) programming language that aims to simplify package management and deployment. Anaconda Distribution is the easiest way to perform tasks in Python on Linux, Windows, and Mac OS X. (link: https://www.anaconda.com/distribution/)
 * **requests** library: You can install _requests_ via _pip_ -> `pip install requests`
 
 ### Installation/Run
 
-RLGen is easy to use. To run the tool you have to fulfill the requirements described above and Clone or Download it from the Github repository to your local computer. Then you have to head to the directory where the `rlgen.py` is located and run the Python script with the appropriate arguments for each Issue Tracking System (JIRA or Bugzilla). These arguments are presented for each system correspondingly to the following links:
+RLGen is easy to use. To run the tool you have to fulfill the requirements described above and Clone or Download it from the Github repository to your local computer. Then you have to head to the directory where the `rlgen.py` is located and run the Python script with the appropriate arguments for each Issue Tracking System (Jira or Bugzilla). These arguments are presented for each system correspondingly to the following links:
 * Bugzilla: https://github.com/tzamalisp/release-notes-generation-tool/wiki/03-Bugzilla-requester
-* JIRA: https://github.com/tzamalisp/release-notes-generation-tool/wiki/04-JIRA-requester
+* Jira: https://github.com/tzamalisp/release-notes-generation-tool/wiki/04-JIRA-requester
 
 ### Help
 
@@ -26,12 +26,12 @@ Check the [Configuration](https://github.com/tzamalisp/release-notes-generation-
 
 ### Logging
 
-The log files are stored by default under the _log_ folder inside the RLGen _program directory_. The log files are classified into two basic categories based on the Issue Tracking System the tool connects to retrieve information (Bugzilla, JIRA). Each category's log filenames start with the 'bugzilla_' or the 'jira_' prefix to specify the Tracking System the tool requests information. For each prefixed category the corresponding log files are created:
+The log files are stored by default under the _log_ folder inside the RLGen _program directory_. The log files are classified into two basic categories based on the Issue Tracking System the tool connects to retrieve information (Bugzilla, Jira). Each category's log filenames start with the 'bugzilla_' or the 'jira_' prefix to specify the Tracking System the tool requests information. For each prefixed category the corresponding log files are created:
 * Bugzilla:
    * Target Releases
    * Execution Function
    * Data retriever
-* JIRA:
+* Jira:
    * Configuration Terms
    * Connection
    * Target Releases
@@ -43,11 +43,11 @@ The log files are stored by default under the _log_ folder inside the RLGen _pro
 ### v1.0
 
 In this first version of the RLGen tool, the following functionalities requested by the JBoss Community (Red Hat) during the Google Summer of Code 2019 have been all developed successfully. The functions are described below based on each Issue Tracking System that the tool connects to fetch information:
-* JIRA Issue Tracking System:
+* Jira Issue Tracking System:
    * Retrieving the _summary_ and the _description_ for each of the issues related to a _Release Note_.
    * _Multiple Release Notes_ including information (summary, description) about the associated issues can be requested to the API.
    * The Release Notes results can be exported in _ascending_ or _descending_ order.
-   * Information about an Issue can be fetched by requesting directly the JIRA API. This retrieved information can dynamically change each time either by adjusting the specified fields in the _'search_terms.conf'_ file that is located inside the 'conf' directory or by adding the extra fields you want to search for from the _command prompt by calling the related arguments_:
+   * Information about an Issue can be fetched by requesting directly the Jira API. This retrieved information can dynamically change each time either by adjusting the specified fields in the _'search_terms.conf'_ file that is located inside the 'conf' directory or by adding the extra fields you want to search for from the _command prompt by calling the related arguments_:
       * If the actor knows the field name of search, she can easily retrieve the related information.
       * If the actor knows an Issue's _Custom Field ID_ (some IDs are known only by the employees of an organization), can easily retrieve the relevant information.
    * _Users' comments_ related to an Issue can be retrieved.
