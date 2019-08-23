@@ -4,7 +4,7 @@ Below are presented all the features that come with the querying of the Bugzilla
 Arguments:
 * `--tracker -t <tracker: b>`
    * Select the tracker: in this case, Bugzilla.
-* `--release -r <'release_name'> <'release_name'>` 
+* `--release -r <'release_name 01'> <'release_name 02'>` 
    * Define the releases you want to search for related issues.
    * Αdd each Target Release Name separated with SPACE character, inside quotes.
 * `--issue -i <issue ID>`
@@ -19,7 +19,7 @@ Arguments:
       * `h`: bug history (can be used with the `--issue` argument)
       * `a`: user assigned bugs (can be used with the `--user` argument)
       * `u`: user information (can be used with the `--issue` argument)
-* `--name -n <'field'> --name -n <field>`
+* `--name -n <'field 01'> --name -n <field 02>`
    * Define extra terms you want to search for beyond these that are declared in the `search_terms.conf` configuration file.
    * e.g. --name 'resolution' --name 'qa_contact'
 * `--zonetime -z <integer values: 0, 1>`
