@@ -22,7 +22,7 @@ Arguments:
 * `--ascending -a <a, d>`
    * Define the order of the resulted Issues of the Release Notes that come as a response from the Jira API.
    * a: ascending, d: descending
-   * Can only be used with the `--release` function
+   * Can only be used with the `--release` feature.
 * `--zonetime -z <integer values: 0, 1>`
    * Enable/Disable the recording of the Report Time in the filename. By default is Disabled.
    * 0: Disable, 1: Enable
