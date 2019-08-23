@@ -19,31 +19,31 @@ Arguments:
 
 ### Examples
 **release notes:**
-* python rlgen.py --tracker b --release 3.4 --function r
+* `python rlgen.py --tracker b --release 3.4 --function r`
 
 **release notes, adding more than one releases to the query:**
-* python rlgen.py --tracker b --release 3.4 3.6 --function r
+* `python rlgen.py --tracker b --release 3.4 3.6 --function r`
 
 **release notes, adding fields to export:**
-* python rlgen.py --tracker b --release 3.4 --function r --name 'resolution' --name 'qa_contact'
+* `python rlgen.py --tracker b --release 3.4 --function r --name 'resolution' --name 'qa_contact'`
 
 **bug information:**
-* python rlgen.py --tracker b --issue 1376835 --function b
+* `python rlgen.py --tracker b --issue 1376835 --function b`
 
 **bug information, adding fields to export:**
-* python rlgen.py --tracker b --issue 1376835 --function b --name 'resolution' --name 'qa_contact'
+* `python rlgen.py --tracker b --issue 1376835 --function b --name 'resolution' --name 'qa_contact'`
 
 **bug comments:**
-* python rlgen.py --tracker b --issue 1376835 --function c
+* `python rlgen.py --tracker b --issue 1376835 --function c`
 
 **bug history:**
-* python rlgen.py --tracker b --issue 1376835 --function h
+* `python rlgen.py --tracker b --issue 1376835 --function h`
 
 **user info:**
-* python rlgen.py --tracker b --user johndoe@example.com --function u
+* `python rlgen.py --tracker b --user johndoe@example.com --function u`
 
 **user bugs:**
-- python rlgen.py --tracker b --user johndoe@example.com --function a
+* `python rlgen.py --tracker b --user johndoe@example.com --function a`
 
 
 ## Fields
