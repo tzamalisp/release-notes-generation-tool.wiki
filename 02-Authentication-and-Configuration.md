@@ -12,14 +12,14 @@ To achieve full access to the API the usage of _a personal API key_ is necessary
 
 #### Basic Authentication
 After registering to the organization's Bugzilla dashboard, the following fields have to be completed:
-* Organization URL: You have to fill the **`company`** key inside the __config.conf__ file under the `[bugzilla_basic_auth]` field with the organization's URL that follows the prefix of the Bugzilla link. e.g. from the `https://bugzilla.redhat.com/`, you use the `redhat.com` only!
-* Username: You have to fill the **`username`** key inside the __config.conf__ file under the `[bugzilla_basic_auth]` field
-* Password: You have to fill the **`password`** key inside the __config.conf__ file under the `[bugzilla_basic_auth]` field
+* Organization URL: You have to fill the **`company`** key inside the _config.conf_ file under the `[bugzilla_basic_auth]` field with the organization's URL that follows the prefix of the Bugzilla link. e.g. from the `https://bugzilla.redhat.com/`, you use the `redhat.com` only!
+* Username: You have to fill the **`username`** key inside the _config.conf_ file under the `[bugzilla_basic_auth]` field
+* Password: You have to fill the **`password`** key inside the _config.conf_ file under the `[bugzilla_basic_auth]` field
 
 #### oAuth
 _A mandatory part_ here is that the **`company`** key of the `[bugzilla_basic_auth]` field must be filled up with the organization's URL before setting up the API Key (as shown in the above section). Thus, the following fields have to be completed with the necessary information:
-* Organization URL: You have to fill the **`company`** key inside the __config.conf__ file under the `[bugzilla_basic_auth]` field
-* Organization URL: You have to fill the **`api_key`** key inside the __config.conf__ file under the `[bugzilla_oauth]` field
+* Organization URL: You have to fill the **`company`** key inside the _config.conf_ file under the `[bugzilla_basic_auth]` field
+* Organization URL: You have to fill the **`api_key`** key inside the _config.conf_ file under the `[bugzilla_oauth]` field
 
 ### Jira - Credentials to access the API
 To access the Jira API a registration to the organization's Jira dashboard or to its applications, communities, support, and more is a necessary step. Please, contact with the organization's JIRA administrators to give you the appropriate permissions, which may differ from organization to organization based on their internal regulations. Then, based on which method will be used to connect with the tool to the Issue Tracking System, you have to set up the following configuration parts inside the **'conf/config.conf'** file.
