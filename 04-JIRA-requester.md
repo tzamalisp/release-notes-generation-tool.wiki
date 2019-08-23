@@ -19,6 +19,10 @@ Arguments:
    * Define the extra _Custom Field IDs_ you want to search for beyond these that are declared in the `search_terms.conf` file. Each Custom Field ID must be an _integer_ and the number of the _IDs_ must be _equal_ to the number of the _Custom Field Names_ you saw above.
 * `--searchterms -s <'term 01'> <'term 02'>`
    * Define the extra terms you want to search for beyond these that are declared in the `search_terms.conf` file
+* `--ascending -a <a, d>`
+   * Define the order of the resulted Issues of the Release Notes that come as a response from the Jira API.
+   * a: ascending, d: descending
+   * Can only be used with the `--release` function
 * `--zonetime -z <integer values: 0, 1>`
    * Enable/Disable the recording of the Report Time in the filename. By default is Disabled.
    * 0: Disable, 1: Enable
