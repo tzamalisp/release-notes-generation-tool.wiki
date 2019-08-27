@@ -6,7 +6,7 @@ The code in this repository was written for Google Summer of Code 2019 project f
 
 As the RLGen tool queries request directly the Jira and the Bugzilla Issue Tracking Systems, the only requirements are the following:
 * **Python 3.x**: I suggest run Python with the interpreter that comes with the installation of Anaconda/Conda Distribution, which is an Open Source (and of course free to use) distribution of the Python (and R) programming language that aims to simplify package management and deployment. Anaconda Distribution is the easiest way to perform tasks in Python on Linux, Windows, and Mac OS X. (link: https://www.anaconda.com/distribution/)
-* **requests** library: You can install _requests_ via _pip_ -> `pip install requests`
+* **requests** library: You can install _requests_ via `pip` -> `pip install requests`
 
 ### Installation/Run
 
